@@ -17,4 +17,4 @@
 
 ## Screenshots
 
-![Snake](Snake In Action.png)
+![Snake]([Snake In Action.png](https://github.com/NeonFoxVG/Snake-Game-With-CPP-And-OpenGL/blob/main/Snake%20In%20Action.png))
